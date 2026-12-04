@@ -12,7 +12,7 @@ One preparation, $`m`$ ordinary calls, and one signed measurement therefore dist
 
 ## A three-qubit example
 
-On three data qubits with a fixed real computational basis, every real gate supported on one or two qubits has positive full-register determinant. A real gate supported on $`k<3`$ qubits contributes $`\det(G)^{2^{3-k}}=+1`$. Toffoli swaps one pair of computational basis states and has determinant $`-1`$. A negative result from four calls to an unknown real eight-dimensional channel therefore certifies that no circuit built from real one- and two-qubit gates on those same data qubits can implement it. The synthesis statement assumes real gates and no auxiliary workspace.
+On three data qubits with a fixed real computational basis, every real gate supported on one or two qubits has positive full-register determinant. A real gate supported on $`k\lt 3`$ qubits contributes $`\det(G)^{2^{3-k}}=+1`$. Toffoli swaps one pair of computational basis states and has determinant $`-1`$. A negative result from four calls to an unknown real eight-dimensional channel therefore certifies that no circuit built from real one- and two-qubit gates on those same data qubits can implement it. The synthesis statement assumes real gates and no auxiliary workspace.
 
 ## Follow the proofs
 

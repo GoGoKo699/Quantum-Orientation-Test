@@ -2,12 +2,12 @@
 
 **Can ordinary calls to an unknown quantum gate tell whether it preserves or reverses real orientation?** In even dimension, a circuit using half as many calls as the dimension determines the sign exactly. Below that budget, even adaptive circuits have chance-level success in the worst case.
 
-The circuit prepares a superposition of complementary antisymmetric states, applies the gate once to each occupied register, and measures the Hodge star. The measurement returns one bit and uses every trial. The oracle interface supplies forward quantum channels. Preparation and readout use trusted gates.
+The circuit prepares a superposition of complementary antisymmetric states, applies the gate once to each occupied register, and measures the Hodge star. The measurement returns one bit and uses every trial. The oracle interface supplies forward quantum channels. Preparation and readout use $`O(d^2\log d)`$ additional gates and $`O(d\log d)`$ live qubits in the known-rotation gate model.
 
 | Setting | Supported result |
 | --- | --- |
 | Real gate in even dimension $`d=2m`$ in a known basis | $`m`$ calls are necessary and sufficient |
-| Fixed coherent phase distortion of width $`\Delta<\pi/2`$ | Exact worst-case success at $`m`$ calls |
+| Fixed coherent phase distortion of width $`\Delta\lt\pi/2`$ | Exact worst-case success at $`m`$ calls |
 | Width $`\Delta=\lambda/\sqrt d`$ at the same budget | Success approaches $`(1+e^{-\lambda^2/8})/2`$ |
 
 In odd dimension, the representatives $`O`$ and $`-O`$ give the same channel and opposite orientations. In even dimension, the orientation survives both the channel's global-phase freedom and the stated small coherent distortion.
