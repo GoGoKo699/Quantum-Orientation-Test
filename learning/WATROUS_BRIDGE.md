@@ -35,6 +35,10 @@ A diagonal coherent phase error gives a gradual change in the same experiment. F
 
 The project links these objects with two constructions. For the protocol, the Hodge star converts the orientation sign into a measurable exchange of eigenspaces. For the converse, averaging Choi moments with determinant weights selects the volume tensor at exactly the degree where it first occurs. Under a coherent phase error, that projection acquires a spectral coefficient. The same coefficient is the protocol's measured contrast. [Protocol and exact minimax proof](../science/minimax.md).
 
+## Inversion under an unknown real basis
+
+Use §§2.2–2.3 and §3.1 to track the Choi operator and the final state discrimination measurement. In the four-level problem, Haar averaging keeps the one-call weights on scalar, symmetric traceless, and antisymmetric matrices. Those weights agree for the two labels. Two forward calls on the same gate can preserve a relative phase between invariant amplitudes, which the witness measures through a pair of off-diagonal entries. For fixed-order adaptivity, the intermediate operation acts on the first output and retained memory before the second input is chosen. [Chapter 2][watrous2] · [Chapter 3][watrous3] · [Four-level problem and witness](../science/inversion.md).
+
 [watrous]: https://cs.uwaterloo.ca/~watrous/TQI/
 [watrous1]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf
 [watrous2]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf

@@ -46,7 +46,7 @@ Read a unitary channel's Choi operator as a rank-one outer product of its vector
 
 ### M11 — Why do adaptive strategies still give linear tests of channel moments?
 
-Follow a fixed strategy while keeping its query slots open. Explain how inserting each slot's Choi operator and summing histories preserves linearity in the tensor product, even when later operations depend on earlier outcomes. Builds on M04, M09, and M10. [Proof](../science/minimax.md).
+Follow a fixed strategy while keeping its query slots open. Explain how inserting each slot's Choi operator and summing histories preserves linearity in the tensor product, even when later operations depend on earlier outcomes. In the four-level inversion example, explain why a fixed basis shared by the calls requires averaging the tensor product as a whole. Builds on M04, M09, and M10. [Proof](../science/minimax.md) · [Four-level example](../science/inversion.md).
 
 ### M12 — What does determinant-weighted averaging select?
 
@@ -124,7 +124,7 @@ Distinguish positive minimax bias from exact or unambiguous discrimination. Rela
 
 ### M30 — What does the orientation test certify?
 
-Connect the even-dimensional phase quotient, the $`d/2`$ threshold, and the coherent-error calibration law into one operational claim. Explain how the certified orientation depends on the specified real structure, how the query budget differs from compilation costs, and which success guarantee applies at zero and positive error width. Builds on M14–M29. [Scientific overview](../science/README.md).
+Connect the even-dimensional phase quotient, the $`d/2`$ threshold, and the coherent-error calibration law into one operational claim. Explain how the certified orientation depends on the specified real structure, how the query budget differs from compilation costs, and which success guarantee applies at zero and positive error width. Compare the determinant label with the inversion labels of two gates with determinant $`+1`$. Use the invariant amplitudes to derive the $`7/12`$ witness success and the spectra to explain the complex-basis limit. Builds on M14–M29. [Scientific overview](../science/README.md) · [Inversion witness](../science/inversion.md).
 
 [c1]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf
 [c2]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf

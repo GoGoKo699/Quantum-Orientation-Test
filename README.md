@@ -19,6 +19,7 @@ In odd dimension, the representatives $`O`$ and $`-O`$ give the same channel and
 - [Optimality and coherent errors](science/minimax.md) proves the adaptive lower bound and exact success curve.
 - [Circuit](science/circuit.md) implements antisymmetric preparation and readout with reversible basis operations.
 - [Related work](science/related-work.md) compares the ordinary-channel interface with controlled determinant estimation and group-oracle learning.
+- [Inversion in an unknown real basis](science/inversion.md) gives a two-call witness for a different label and links to the exact optima in [Quantum-Spectral-Handedness](https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/main/science/orthogonal-basis.md).
 
 ## Learn and reproduce
 
