@@ -80,7 +80,7 @@ At $`2t=d`$, use coordinate sign flips to force each coordinate to appear once. 
 
 ### M19 — Why does the noisy label have a sharp promise boundary?
 
-Compare the phases of $`U^TU`$ to twice the phases of $`H`$. Explain how a short arc fixes the relative half-phase choices and how the remaining common choice leaves the sign fixed for even $`d`$. Examine the two labels of $`\operatorname{diag}(i,1,\ldots,1)`$ at width $`\pi/2`$. Builds on M03 and M13. [Model](../science/model.md) · [Proof](../science/minimax.md).
+Compare the phases of $`U^TU`$ to twice the phases of $`H`$. Explain how a short arc fixes the relative half-phase choices and how the remaining common choice leaves the sign fixed for even $`d`$. Examine the two labels of $`\mathrm{diag}(i,1,\ldots,1)`$ at width $`\pi/2`$. Builds on M03 and M13. [Model](../science/model.md) · [Proof](../science/minimax.md).
 
 ### M20 — Why does the noisy test mix complementary pairs?
 

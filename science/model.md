@@ -9,7 +9,12 @@ Fix a known orthonormal basis of $`V=\mathbb C^d`$. Real matrices and transpose 
 In the ideal promise $`U=O\in O(d)`$, the target is $`s=\det O`$. For coherent error, the promise is
 
 ```math
-U=L e^{iH} R,\qquad L,R\in O(d),\qquad H\in\mathbb R^{d\times d},\quad
+U=L e^{iH} R,\qquad L,R\in O(d),\qquad H\in\mathbb R^{d\times d}.
+```
+
+The real symmetric perturbation satisfies the width bound
+
+```math
 H^{\mathsf T}=H,\qquad \lambda_{\max}(H)-\lambda_{\min}(H)\le \Delta<\frac{\pi}{2}.
 ```
 
@@ -17,9 +22,9 @@ The experimenter knows the width bound $`\Delta`$. The factors and the spectrum 
 
 ## The label survives global phase
 
-Write $`U=O e^{iW}`$ with $`O=LR`$ and $`W=R^{\mathsf T}HR`$. Then $`U^{\mathsf T}U=e^{2iW}`$ and $`s=\det U\,e^{-i\operatorname{tr}W}`$. The eigenvalues of $`W`$ have width less than $`\pi/2`$. After fixing an eigenphase of $`U^{\mathsf T}U`$ as a reference, each other relative eigenphase has a unique lift in $`(-\pi,\pi)`$. Eigenvectors in a repeated eigenphase subspace share the same lift because the allowed width of $`W`$ is less than $`\pi`$. Thus any two permitted lifts of the eigenvalues of $`W`$ differ by one common multiple of $`\pi`$. In even dimension that shift leaves $`e^{-i\operatorname{tr}W}`$ unchanged. Rephasing $`U`$ by $`e^{i\phi}`$ adds $`\phi I`$ to $`W`$ and the two factors in the sign cancel the resulting phase.
+Write $`U=O e^{iW}`$ with $`O=LR`$ and $`W=R^{\mathsf T}HR`$. Then $`U^{\mathsf T}U=e^{2iW}`$ and $`s=\det U\,e^{-i\mathrm{tr}W}`$. The eigenvalues of $`W`$ have width less than $`\pi/2`$. After fixing an eigenphase of $`U^{\mathsf T}U`$ as a reference, each other relative eigenphase has a unique lift in $`(-\pi,\pi)`$. Eigenvectors in a repeated eigenphase subspace share the same lift because the allowed width of $`W`$ is less than $`\pi`$. Thus any two permitted lifts of the eigenvalues of $`W`$ differ by one common multiple of $`\pi`$. In even dimension that shift leaves $`e^{-i\mathrm{tr}W}`$ unchanged. Rephasing $`U`$ by $`e^{i\phi}`$ adds $`\phi I`$ to $`W`$ and the two factors in the sign cancel the resulting phase.
 
-The strict width bound is sharp for identifiability over this promise class. The gate $`\operatorname{diag}(i,1,\ldots,1)`$ admits opposite signs by taking its lone phase to be $`+\pi/2`$ or $`-\pi/2`$ and adjusting one real diagonal entry. Both choices have width $`\pi/2`$. In odd dimension, even the ideal channels of $`O`$ and $`-O`$ coincide while their determinant signs are opposite.
+The strict width bound is sharp for identifiability over this promise class. The gate $`\mathrm{diag}(i,1,\ldots,1)`$ admits opposite signs by taking its lone phase to be $`+\pi/2`$ or $`-\pi/2`$ and adjusting one real diagonal entry. Both choices have width $`\pi/2`$. In odd dimension, even the ideal channels of $`O`$ and $`-O`$ coincide while their determinant signs are opposite.
 
 ## The middle exterior power
 
@@ -41,13 +46,18 @@ In the occupation encoding the logical observable $`J`$ is the restriction of $`
 Diagonalize the real symmetric $`H`$ with an orthogonal change of basis and absorb that change into $`L,R`$. Let $`\theta_1,\ldots,\theta_d`$ be the resulting diagonal entries and write $`\theta_S=\sum_{j\in S}\theta_j`$. With $`W_U=\Lambda^m U`$, the expected outcome is
 
 ```math
-\operatorname{tr}(J W_U\rho_+W_U^\dagger)
-=\frac{\operatorname{tr}(J W_U J W_U^\dagger)}{D}
-=s\,b(H),\qquad
+\mathrm{tr}(J W_U\rho_+W_U^\dagger)
+=\frac{\mathrm{tr}(J W_U J W_U^\dagger)}{D}
+=s\,b(H).
+```
+
+The spectral contrast is
+
+```math
 b(H)=\frac{1}{D}\sum_{|S|=m}\cos(\theta_S-\theta_{S^c}).
 ```
 
-The first equality uses $`\operatorname{tr}J=0`$. Orthogonal covariance gives the factor $`s`$. On the diagonal core, the two applications of $`J`$ exchange complementary subset phases, producing $`e^{i(\theta_S-\theta_{S^c})}`$ up to an exchange of summation indices. Complementary pairs make the sum real. The [matching formula](minimax.md#the-least-favorable-spectrum) proves $`b(H)>0`$ under the promise and gives the exact worst case.
+The first equality uses $`\mathrm{tr}J=0`$. Orthogonal covariance gives the factor $`s`$. On the diagonal core, the two applications of $`J`$ exchange complementary subset phases, producing $`e^{i(\theta_S-\theta_{S^c})}`$ up to an exchange of summation indices. Complementary pairs make the sum real. The [matching formula](minimax.md#the-least-favorable-spectrum) proves $`b(H)>0`$ under the promise and gives the exact worst case.
 
 A determinant-negative result has a direct synthesis implication for real circuits on the same $`n`$ data rebits. A real orthogonal gate applied to only $`k\lt n`$ of them has determinant $`(\det G)^{2^{n-k}}=+1`$ on the full register. Any product of those gates also has positive determinant. The witness concerns real gates confined to the given data register.
 

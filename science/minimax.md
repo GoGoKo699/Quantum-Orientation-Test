@@ -3,21 +3,22 @@
 Write $`P_t(\Delta)`$ for the best worst-case success probability with at most $`t`$ forward calls under the [orientation promise](model.md). In dimension $`d=2m`$, the exact answers through the first informative query budget are
 
 ```math
-P_t(\Delta)=
-\begin{cases}
-\tfrac12,&0\le t<m,\\[2pt]
-\tfrac12\bigl(1+\min\{a_m(\Delta),a_{m-1}(\Delta)\}\bigr),&t=m,
-\end{cases}
+P_t(\Delta)=\tfrac12\quad(0\le t\lt m),
 \qquad
-a_k(\Delta)=
-\frac{[z^k](1+2\cos(\Delta)z+z^2)^m}{\binom{2m}{k}}.
+P_m(\Delta)=\tfrac12\bigl(1+\min\{a_m(\Delta),a_{m-1}(\Delta)\}\bigr).
+```
+
+The two candidate contrasts use coefficients of a polynomial.
+
+```math
+a_k(\Delta)=\frac{[z^k](1+2\cos(\Delta)z+z^2)^m}{\binom{2m}{k}}.
 ```
 
 The lower budget yields zero worst-case bias even for adaptive testers. At $`t=m`$ the parallel Hodge test attains the adaptive optimum. In particular $`P_m(0)=1`$, giving the exact noiseless query complexity. With $`m`$ fixed and arbitrary fixed phase spectrum $`H`$ of width less than $`\pi/2`$, the optimal worst-case bias over its unknown left and right orthogonal factors is $`b(H)`$.
 
 ## Adaptive converse from signed volume
 
-Let $`\mathcal B_d`$ be the finite group of real signed permutation matrices. Draw $`L,R`$ independently and uniformly from $`\mathcal B_d`$ and put $`U=L D_\theta R`$, where $`D_\theta=\operatorname{diag}(e^{i\theta_1},\ldots,e^{i\theta_d})`$. Both signs $`s=\det L\det R`$ have equal prior probability. This ensemble lies within the promise, so its optimal average success bounds the worst-case optimum from above.
+Let $`\mathcal B_d`$ be the finite group of real signed permutation matrices. Draw $`L,R`$ independently and uniformly from $`\mathcal B_d`$ and put $`U=L D_\theta R`$, where $`D_\theta=\mathrm{diag}(e^{i\theta_1},\ldots,e^{i\theta_d})`$. Both signs $`s=\det L\det R`$ have equal prior probability. This ensemble lies within the promise, so its optimal average success bounds the worst-case optimum from above.
 
 For a fixed tester, the expected guess is a linear functional $`F`$ of the tensor product $`C(U)^{\otimes t}`$ of one-use Choi operators. This holds with adaptive operations because successive compositions are multilinear in the individual operator slots. Conditioning and summing over intermediate outcomes still gives a linear contraction of the tensor product. A tester that stops early can pad its remaining slots with calls on discarded registers. Therefore its average bias under the signed ensemble is $`F(A_t(\theta))`$, with
 

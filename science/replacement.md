@@ -1,6 +1,6 @@
 # Input-independent replacement
 
-Consider the forward channel that, independently at each call, acts as $`\operatorname{Ad}_U`$ with probability $`1-p`$ and discards its input and prepares a fixed state $`\sigma`$ with probability $`p`$. The replacement state and probability are independent of the unknown gate. The replacement flag need not be observed.
+Consider the forward channel that, independently at each call, acts as $`\mathrm{Ad}_U`$ with probability $`1-p`$ and discards its input and prepares a fixed state $`\sigma`$ with probability $`p`$. The replacement state and probability are independent of the unknown gate. The replacement flag need not be observed.
 
 At the minimum budget $`m=d/2`$, the exact minimax contrast is the optimal coherent-error contrast from the [spectral promise](minimax.md) multiplied by $`(1-p)^m`$.
 
