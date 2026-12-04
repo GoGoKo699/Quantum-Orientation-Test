@@ -1,0 +1,14 @@
+# Quantum Orientation Test
+
+> Exact orientation testing for ordinary real unitary channels in even dimension and an exact query-budget law for fixed coherent errors.
+
+- [Overview](README.md)
+- [Scientific reading order and three-qubit example](science/README.md)
+- [Channel model, sign identifiability, and Hodge measurement](science/model.md)
+- [Adaptive query lower bound and coherent-error minimax](science/minimax.md)
+- [Preparation, readout, and resources](science/circuit.md)
+- [Input-independent replacements](science/replacement.md)
+- [Prior literature and oracle differences](science/related-work.md)
+- [Learning route and anchor](learning/README.md)
+- [Thirty project milestones](learning/MILESTONES.md)
+- [Reproducibility commands and finite check scope](verification/README.md)
