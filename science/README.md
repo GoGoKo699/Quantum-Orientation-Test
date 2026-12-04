@@ -2,6 +2,8 @@
 
 A gate supplied as a channel has an unobservable global phase. In a known real basis, the two real representatives of the same channel differ by a sign. For even dimension they agree on the determinant, so orientation is a channel property.
 
+The [four-level inversion problem](inversion.md) uses the same ordinary forward calls with a different promise. Its two representatives have determinant $`+1`$, and the label selects between a fixed gate and its inverse in an unknown real basis.
+
 Take $`d=2m`$ and write $`|S\rangle`$ for the antisymmetric state of an $`m`$-element basis subset. The Hodge star exchanges each subset with its complement, with a phase that accounts for the orientation of the full basis. Its Hermitian normalization $`J`$ takes opposite signs on the two output sectors when the unknown gate reverses orientation.
 
 ```math
