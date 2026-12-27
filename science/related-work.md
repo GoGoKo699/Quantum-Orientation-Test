@@ -12,6 +12,10 @@ Restricting the gate to a diagonal sign matrix gives the parity problem. The $`d
 
 Berry and colleagues give a reversible sorting method for antisymmetrizing first-quantized fermion registers. That state-preparation primitive applies to complementary lists, and the Hodge readout then turns their relative phase into an outcome from local Pauli measurements in the occupation encoding. [First-quantized antisymmetrization](https://doi.org/10.1038/s41534-018-0071-5)
 
+## Memory between calls
+
+[Bisio, D’Ariano, Perinotti and Sedlák](https://doi.org/10.1103/PhysRevA.85.032333) study the quantum memory required to implement a strategy with classical assistance. The [sequential test](memory.md) uses this distinction between quantum and classical storage. It optimizes the orientation score over all allowed strategies at a fixed query budget. The individual antisymmetric projection bounds multiply along a single causal experiment. Achieving one of them does not imply that a tester can achieve all of them simultaneously.
+
 ## Orientation and spectral handedness
 
 Quantum-Spectral-Handedness distinguishes the hidden conjugacy orbit of a known projective spectrum from the orbit of its inverse. Its hidden basis is unitary and the decision depends on phase-balanced spectral invariants. The orientation label here comes from the component of a real orthogonal factor in a known real structure. For a real orthogonal gate $`O`$, the gates $`O`$ and $`O^{\mathsf T}`$ have identical determinant signs. They also belong to the same orthogonal conjugacy class, as is seen by reversing the angle on each real rotation plane. The two decision problems therefore encode different information about a gate. [Quantum-Spectral-Handedness](https://github.com/GoGoKo699/Quantum-Spectral-Handedness)

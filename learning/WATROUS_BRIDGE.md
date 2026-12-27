@@ -35,6 +35,18 @@ A diagonal coherent phase error gives a gradual change in the same experiment. F
 
 The project links these objects with two constructions. For the protocol, the Hodge star converts the orientation sign into a measurable exchange of eigenspaces. For the converse, averaging Choi moments with determinant weights selects the volume tensor at exactly the degree where it first occurs. Under a coherent phase error, that projection acquires a spectral coefficient. The same coefficient is the protocol's measured contrast. [Protocol and exact minimax proof](../science/minimax.md).
 
+## Two calls with limited memory
+
+Take four dimensions. Send the positive circular state in the first coordinate plane, then its counterpart in the second plane. Measure each output separately in the four circular basis vectors. Of the 24 ways to permute four coordinates, eight send whole planes to whole planes. On those eight the product of measured signs is exact. The others give zero mean score. With the [random basis changes](../science/memory.md#turning-an-average-into-a-guarantee), the resulting bias $`1/3`$ holds for every real gate.
+
+Could arbitrary classical feedback bring this bias to one? Use the Choi trace rule in [Eq. (2.66)][watrous2] and the antisymmetric projector in [Proposition 7.7][watrous7]. The signed score is bounded by the probability that the two emitted inputs pass an antisymmetric test in the [auxiliary experiment](../science/memory.md#why-feedback-cannot-avoid-the-memory-bound). With only classical records they form a mixture of product states. For unit vectors $`u,v`$ the probability is
+
+```math
+\frac{1-|\langle u,v\rangle|^2}{2}\le\frac12.
+```
+
+The best classical-record bias therefore lies between $`1/3`$ and $`1/2`$. With an $`r`$-dimensional register, [Eq. (1.164)][watrous1] gives a decomposition into at most $`r`$ Schmidt terms for each pure component at the cut. Follow the same projection one register at a time to see how this rank enters the general bound.
+
 ## Inversion under an unknown real basis
 
 Use §§2.2–2.3 and §3.1 to track the Choi operator and the final state discrimination measurement. In the four-level problem, Haar averaging keeps the one-call weights on scalar, symmetric traceless, and antisymmetric matrices. Those weights agree for the two labels. Two forward calls on the same gate can preserve a relative phase between invariant amplitudes, which the witness measures through a pair of off-diagonal entries. For fixed-order adaptivity, the intermediate operation acts on the first output and retained memory before the second input is chosen. [Chapter 2][watrous2] · [Chapter 3][watrous3] · [Four-level problem and witness](../science/inversion.md).

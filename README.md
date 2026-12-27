@@ -12,6 +12,18 @@ The circuit prepares a superposition of complementary antisymmetric states, appl
 
 In odd dimension, the representatives $`O`$ and $`-O`$ give the same channel and opposite orientations. In even dimension, the orientation survives both the channel's global-phase freedom and the stated small coherent distortion.
 
+## When the gate accepts one register at a time
+
+With twelve levels, six calls suffice for certainty with the joint test. Suppose the tester must release its quantum workspace after each call and can keep only classical records. Its bias (twice success minus one) is then at most $`1/720`$. Keeping ten coherent levels and feeding them into the next call already gives bias $`1/66`$.
+
+For $`d=2m`$ and retained quantum dimension $`r=o(m)`$, the [sequential memory bounds](science/memory.md) give the leading logarithm of the best worst-case bias on real gates,
+
+```math
+-\ln\beta_m(r)=m\ln(m/r)+O(m).
+```
+
+The bound allows arbitrary classical feedback and fresh ancillas within each call. The forwarding protocol measures which block contains the output while preserving coherence within that block.
+
 ## Read the science
 
 - [Scientific overview](science/README.md) introduces the test, its resource cost, and a three-qubit example.
