@@ -22,6 +22,7 @@ On three data qubits with a fixed real computational basis, every real gate supp
 2. [Optimality and coherent errors](minimax.md) derives the adaptive lower bound and the finite and asymptotic noise guarantees.
 3. [Circuit construction](circuit.md) reduces preparation and readout to trusted reversible operations.
 4. [Replacement errors](replacement.md) treats input-independent replacement at the same query budget.
-5. [Related work](related-work.md) records the oracle and theorem comparisons.
+5. [Sequential memory](memory.md) bounds what a tester can do when its quantum register must fit through every gap between calls. The proof turns the signed average into a sequence of antisymmetry tests.
+6. [Related work](related-work.md) records the oracle and theorem comparisons.
 
-Use the [finite checks](../verification/README.md) to replay both orientations, the signed group average, and the spectral minimization.
+Use the [finite checks](../verification/README.md) to replay both orientations, the signed group average, the spectral minimization, and both memory-limited protocols.

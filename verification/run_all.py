@@ -1,4 +1,4 @@
-"""Finite checks for the orientation test, its circuit, and the inversion witness."""
+"""Finite checks for the orientation test, its memory cost, its circuit, and the inversion witness."""
 
 from itertools import combinations, permutations, product
 from math import comb, factorial, prod
@@ -9,6 +9,7 @@ import sys
 import numpy as np
 
 from check_inversion import check_inversion_witness
+from check_memory import check_memory
 
 
 def hodge_matrix(d):
@@ -133,6 +134,7 @@ def main():
     check_signed_projection()
     check_endpoint_minimum()
     check_inversion_witness()
+    check_memory()
     sys.stdout.flush()
     script = Path(__file__).with_name("check_circuit.py")
     subprocess.run([sys.executable, "-B", str(script)], check=True)

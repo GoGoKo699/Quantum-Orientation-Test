@@ -1,6 +1,6 @@
 # Learning milestones
 
-The first fourteen milestones establish the oracle model, antisymmetry, and the language for comparing strategies. The next sixteen follow the construction and converse through the calibrated-error result and a circuit realization.
+The first fourteen milestones establish the oracle model, antisymmetry, and the language for comparing strategies. The next sixteen follow the construction and converse through the calibrated-error result, circuit realization and memory constraint.
 
 ## Background and preliminaries
 
@@ -114,9 +114,9 @@ At either minimizing count, track the fraction of matching edges that cross the 
 
 Explain how randomizing the input eigenspace sign and multiplying it into the output score isolates a signed Hodge operator. Show why discarding any one query input annihilates its signed contribution, and why independent replacement leaves the all-good probability as a factor. Builds on M08, M20, and M21. [Replacement analysis](../science/replacement.md).
 
-### M28 — How can a register circuit read the Hodge sign?
+### M28 — What does the Hodge readout cost in gates and memory?
 
-Follow the preparation from a complementary superposition to an antisymmetric tensor probe. After the calls, follow the conversion to an occupation-bit representation and connect its local Pauli measurements to the product sign. Account separately for query calls, trusted gates, and workspace. Builds on M05, M07–M08, and M16. [Circuit](../science/circuit.md).
+Follow the preparation from a complementary superposition to an antisymmetric tensor probe. After the calls, follow the conversion to an occupation-bit representation and connect its local Pauli measurements to the product sign. Account separately for query calls, trusted gates, and workspace. Use the signed moment to bound the score by a sequence of antisymmetric projection probabilities. Show how Schmidt rank limits each factor and why the resulting product and block forwarding agree in the leading logarithm for $`r=o(m)`$. Builds on M05, M07–M08, M16 and M21. [Circuit](../science/circuit.md) · [Two-call example](WATROUS_BRIDGE.md#two-calls-with-limited-memory) · [Sequential bounds](../science/memory.md).
 
 ### M29 — What is possible with a positive phase-error width?
 
@@ -124,7 +124,7 @@ Distinguish positive minimax bias from exact or unambiguous discrimination. Rela
 
 ### M30 — What does the orientation test certify?
 
-Connect the even-dimensional phase quotient, the $`d/2`$ threshold, and the coherent-error calibration law into one operational claim. Explain how the certified orientation depends on the specified real structure, how the query budget differs from compilation costs, and which success guarantee applies at zero and positive error width. Compare the determinant label with the inversion labels of two gates with determinant $`+1`$. Use the invariant amplitudes to derive the $`7/12`$ witness success and the spectra to explain the complex-basis limit. Builds on M14–M29. [Scientific overview](../science/README.md) · [Inversion witness](../science/inversion.md).
+Connect the even-dimensional phase quotient, the $`d/2`$ threshold, and the coherent-error calibration law into one operational claim. Explain how the guarantee depends on the real basis, the phase width and the workspace that survives between calls. At twelve levels compare the joint measurement, the classical-record ceiling and the ten-level forwarding strategy. Compare the determinant label with the inversion labels of two gates with determinant $`+1`$. Use the invariant amplitudes to derive the $`7/12`$ witness success and the spectra to explain the complex-basis limit. Builds on M14–M29. [Scientific overview](../science/README.md) · [Inversion witness](../science/inversion.md).
 
 [c1]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf
 [c2]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf

@@ -47,6 +47,8 @@ At $`t=m`$ the coefficient of the volume projector is
 
 Every subset appears $`(m!)^2`$ times in the expansion over permutations of the $`d`$ positions. Hence $`A_m(\theta)=b(H)A_m(0)`$ even before fixing a tester. Every tester has $`|F(A_m(0))|\le1`$ because the latter quantity is its bias on the ideal signed ensemble. The [Hodge test](model.md#what-the-same-test-measures-with-coherent-error) attains bias $`b(H)`$ for every pair of orthogonal factors. Using a least-favorable spectrum in this signed prior and testing with the same Hodge protocol gives the stated minimax bound.
 
+The [sequential memory converse](memory.md#why-feedback-cannot-avoid-the-memory-bound) bounds the ideal factor $`|F(A_m(0))|`$ more tightly when coherent storage is limited between calls. The same spectral coefficient applies.
+
 ## The least-favorable spectrum
 
 Pair the $`d`$ coordinates by a uniform random perfect matching $`M`$. Independently choose one endpoint from every pair. The selected set is a uniform $`m`$-subset by permutation invariance. The conditional characteristic function factors over the matching, giving

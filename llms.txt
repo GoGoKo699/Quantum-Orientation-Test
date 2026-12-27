@@ -1,11 +1,13 @@
 # Quantum Orientation Test
 
-> Exact orientation testing for ordinary real unitary channels in even dimension and an exact query-budget law for fixed coherent errors.
+> Ordinary calls test the orientation of a real unitary channel in even dimension. At half the dimension in calls, the joint test is exact. For sequential calls with sublinear retained quantum dimension, the leading logarithm of optimal bias is known.
 
 - [Overview](README.md)
 - [Scientific reading order and three-qubit example](science/README.md)
 - [Channel model, sign identifiability, and Hodge measurement](science/model.md)
 - [Adaptive query lower bound and coherent-error minimax](science/minimax.md)
+- [Sequential quantum memory, classical records and block forwarding](science/memory.md)
+- [Distinct two-call inversion problem in a real frame](science/inversion.md)
 - [Preparation, readout, and resources](science/circuit.md)
 - [Input-independent replacements](science/replacement.md)
 - [Prior literature and oracle differences](science/related-work.md)

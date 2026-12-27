@@ -15,10 +15,12 @@ U=L e^{iH} R,\qquad L,R\in O(d),\qquad H\in\mathbb R^{d\times d}.
 The real symmetric perturbation satisfies the width bound
 
 ```math
-H^{\mathsf T}=H,\qquad \lambda_{\max}(H)-\lambda_{\min}(H)\le \Delta<\frac{\pi}{2}.
+H^{\mathsf T}=H,\qquad \lambda_{\max}(H)-\lambda_{\min}(H)\le \Delta\lt\frac{\pi}{2}.
 ```
 
 The experimenter knows the width bound $`\Delta`$. The factors and the spectrum of $`H`$ are unknown and fixed across calls. The sign to infer is $`s=\det(LR)`$. Performance is the infimum of the success probability over the promised channels, with bias $`2P_{\mathrm{success}}-1`$.
+
+The [sequential variant](memory.md) adds a storage constraint. It counts all quantum systems retained between calls toward a joint dimension $`r`$ and allows unlimited classical records. The joint Hodge protocol below assumes unrestricted storage.
 
 ## The label survives global phase
 
